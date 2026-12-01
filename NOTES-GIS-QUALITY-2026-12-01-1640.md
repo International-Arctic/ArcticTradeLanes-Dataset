@@ -1,0 +1,21 @@
+# GIS Quality Loop 2026-12-01 16:40 MSK
+
+- Drift check at 16:41 MSK: none. ATL / returned 200, md5 c24e5823. /api/health ok. /data/atlas.3996 c445977a, /atlas.4326 d8066bdc, manifest b2661d9d, all matching the 16:12 baseline. UM bundle index-DqH8Mttq.js; /api/stats.json geoPinned 1169 / peopleOnMap 903.
+- Shipped (one gated properties-only rebuild, live 16:44 MSK): ARC-PROG-284 Graphite Creek. No geometry changes.
+  - status: "ACTIVE (FS complete Apr 2026; FAST-41 federal decision scheduled 29 Sep 2026 - 25 days out; startup target ~2029)" -> "ACTIVE (federal permits expected Sep 2027 - FAST-41, USACE full EIS; Graphite Creek mine production targeted 2030; per Graphite One investor presentation Oct 2026)".
+  - benefits: the 29-Sep-2026 decision date is now marked as superseded (review moved to a full USACE EIS; permits expected Sep 2027).
+  - city: "~35 mi" -> "~37 mi north of Nome", per EED Rev 0 s1.2 ("approximately 37 miles north of Nome").
+  - sources: a STATUS UPDATE note was appended.
+  - Source: graphiteoneinc.com/wp-content/uploads/2026/10/G1-Corporate-Presentation-4th-Qtr-2026-V3.pdf (slide 13 "Sep 2027 Federal permits FAST-41; USACE EIS", "2030 Production Graphite Creek Mine"; growth-strategy table). Saved here as deck.pdf/deck.txt. Supporting but not cited in the row: the USACE Alaska District Special PN POA-2018-00210 of 15-Sep-2026 (EIS NOI; ROD by 24-Sep-2027, 404 decision by 30-Sep-2027). curl only got HTML from it, so I read it through search.
+  - Open inconsistency: the row's benefits text says "FS completed 23 Apr 2026", but the deck says "FS effective March 25, 2025". This needs a separate check; I did not change it.
+- Gate (Zo atlas-proj/_sync_gen_1640.py, which is _sync_gen_1608 with PIDS={}; base /tmp/atl_base_1640 @725dc97 vs try /tmp/atl_try_1640 @97a7ade, both built from canonical atlas-proj with ref/ne_10m_land.geojson present): PASS.
+  - 1317 features, order same, geom_diffs [].
+  - 4 prop diffs, all on PROG-284 (benefits/city/sources/status), each traced to 97a7ade. No HELD diffs.
+  - lanes 25/25 water-routed; land 3749.0/3749.0; prog fan 20/20; ship water fan 101/101; port_geom [].
+  - Applied: 255 copies in 51 dirs on Zo.
+  - Live (verified 16:44 MSK): 3996 7a5e1fab, 4326 8a2a43ab, manifest d06f6d80.
+- Checked, no move:
+  - PROG-716 Bilibino: KRDV/erdc.ru 25-Dec-2025 gives only "in the town of Bilibino". The registered address is a flat (ul. 30 Let Sovetskoy Chukotki 21 kv 25), not a plant site. The current pin is the town.
+  - PROG-589 Eco-Gas: KRDV/Murmansk govt 14-Jun-2024 says it is on the site of demolished housing for Apatity's builders, "a little over 1 km from the Apatity boundary, ~10 km to Kirovsk". There is no coordinate or parcel number, so it needs a cadastral (PKK) lookup.
+  - FAC-354/370: already schematic (position_quality schematic_corridor_center / schematic_north_pole). Intentional, so no move.
+  - SHIP-029: already flagged UNVERIFIED on 2026-10-28 (no official source found). I found nothing new; the only web hits are our own pages.
