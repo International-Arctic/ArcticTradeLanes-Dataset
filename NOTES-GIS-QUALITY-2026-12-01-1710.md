@@ -1,0 +1,32 @@
+# GIS Quality Loop 2026-12-01 17:10 MSK
+
+- Drift check at 17:10 MSK: none. ATL / returned 200, md5 c24e5823. /api/health ok. Live atlas matched the 16:44 MSK baseline: 3996 7a5e1fab, 4326 8a2a43ab, manifest d06f6d80. UM (unicornsmap.com) bundle index-DqH8Mttq.js; /api/stats.json geoPinned 1169 / peopleOnMap 903.
+- Shipped (one gated properties-only rebuild, live 17:14 MSK): ARC-PROG-284 Graphite Creek feasibility-study date fix. No geometry changes.
+  - benefits: "Feasibility Study - completed 23 Apr 2026 fifteen months ahead of schedule" -> "...completed fifteen months ahead of schedule (NI 43-101 FS effective 25 Mar 2025; technical report filed on SEDAR+ 23 Apr 2025)".
+  - sources: "aheadoftheherd.com (FS completed 23 Apr 2026 15 months early," -> "aheadoftheherd.com (FS completed 15 months early - FS effective 25 Mar 2025, NI 43-101 report filed 23 Apr 2025 per Graphite One news release 23-Apr-2025 and Q1-2025 MD&A,".
+  - Official sources:
+    - graphiteoneinc.com news release 23-Apr-2025, "Completion of a Bankable Feasibility Study" ("effective date of the FS is March 25, 2025").
+    - FS report wp-content/uploads/2025/04/NI-43101_FS_Report_20250422_Final.pdf (cover: "Effective Date: March 25, 2025").
+    - Q1-2025 MD&A (FS report "filed ... on SEDAR+ ... on April 23, 2025").
+    - Oct 2026 deck (../gis-1201-1640/deck.txt: "FS effective March 25, 2025").
+  - The 2026 year in the row was a typo.
+- Gate (Zo atlas-proj/_sync_gen_1710.py, which is _sync_gen_1640 with PIDS={}; base /tmp/atl_base_1710 @7cc5018 vs try /tmp/atl_try_1710 @2b93abe; both built from canonical atlas-proj with ref/ne_10m_land.geojson present): PASS.
+  - 1317 features, order same, geom_diffs [].
+  - 2 prop diffs (PROG-284 benefits/sources), both ALLOW-traced to 2b93abe.
+  - lanes 25/25 water-routed; land 3749.0/3749.0; prog fan 20/20; ship water fan 101/101; port_geom [].
+  - 255 copies in 51 dirs.
+  - New live (verified 17:14 MSK): 3996 3c7fd020, 4326 514e3674, manifest 543b251e.
+- UM people geo sanity (client-side, report only):
+  - /api/people.json count 901 vs stats peopleOnMap 903 (gap 2) and geoPinned 1169.
+  - 26 entries have null lat/lng. 0 are at 0,0, 0 are out of range, so 875 have valid coordinates. No duplicate slugs.
+- Not moved this cycle:
+  - RSC-003: zakupki.gov.ru is unreachable from both the box and Zo (timeout), so there is no cadastral parcel from contract 1770767119726000021.
+  - PROG-298: the hydropower.gl government-take page (7-Jan-2026) has no coordinates. It is a two-project programme (Tasersiaq + Tarsartuup Tasersua), so a single pin stays schematic.
+  - PROG-604: AIDEA holds 7 tracts across the 1002 Area. There is no single official site point.
+- GitHub since 16:40 MSK (13:40Z): only our own commits (Dataset 97a7ade, 7cc5018, 2b93abe; ATL 49ce4d6). No new issues, PRs or comments.
+- Next leads:
+  - RSC-003 via a zakupki mirror or the MChS press photo or plan.
+  - PROG-589 via Rosreestr PKK.
+  - PROG-625 via the GEUS MIN 2020-54 polygon.
+  - PROG-594 is ready (~149 m, Sikuki port-map marker, ../gis-1201-1504/portmap.html).
+  - Also open: PROG-383/FAC-324 and the UM 26 null-coordinate people.
