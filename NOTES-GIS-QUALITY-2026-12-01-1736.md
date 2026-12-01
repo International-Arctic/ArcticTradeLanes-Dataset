@@ -1,0 +1,22 @@
+# GIS Quality Loop 2026-12-01 17:36 MSK
+
+- Drift check at 17:36 MSK: none. ATL / 200 md5 c24e5823; /api/health ok. Live atlas matched the 17:14 baseline (3996 3c7fd020, 4326 514e3674, manifest 543b251e). UM bundle index-DqH8Mttq.js; /api/stats.json peopleOnMap 903.
+- Shipped (one gated properties-only rebuild, live 17:39 MSK): ARC-PROG-383 Sapmai Buorrin, status/sources/last_verified. No geometry change.
+  - status: "...first gathering Ohcejohka June 2026)" -> "...; Levi selected as Finnish pilot city - pop-up on Lapland Avenue during Levi slalom World Cup 13-15 Nov 2026)".
+  - Source: official SSG news 25-Nov-2026, ssg.fi/uutinen/sapmai-buorrin-kaynnisti-pilottikaupunkialoitteen-levilla-pujottelun-maailmancupin-yhteydessa-13-15-11-2026/.
+  - Pin 69.86/27.01 not moved: cross-border programme with no single site. It sits inside Utsjoki municipality (OSM relation 1724822, Nominatim reverse). ssg.fi publishes no office street address. interregaurora.eu page is blocked from the box.
+- Gate (Zo atlas-proj/_sync_gen_1736.py = _sync_gen_1710 with REV0 4b61e1e, REV1 bb0fc32, PIDS={}; both builds from the canonical atlas-proj with ref/ne_10m_land.geojson present): PASS.
+  - 1317 features, order same, geom_diffs [].
+  - 3 prop diffs (PROG-383 status/sources/verified), all ALLOW-traced to bb0fc32.
+  - lanes 25/25 water-routed; land 3749.0/3749.0; prog fan 20/20; ship water fan 101/101; port_geom [].
+  - 255 copies in 51 dirs.
+  - New live (verified 17:39 MSK): 3996 77fdb3a8, 4326 06062d26, manifest b70175e8.
+- FAC-324: already given a metadata QA earlier today (09:40 cycle). No published Arkhangelsk terminal address, so not moved again.
+- SHIP-052 (rounded): KRDV/ERDC 20-May-2026 says construction starts 2027 only after the land plot is formalized. No site has been published, so not moved (already flagged at 10:37).
+- Rounded-pin rescan (live 4326): 28 rounded Point features. They are SHIP-029/052, PROG-298/304/383/589/604/716, FAC-324/354/365/370, RSC-003, TNK-026/028/036/038/044, and ICE-006/010/016/018/023/026/027/034/046/052. Duplicates are PORT-074/123, SHIP-034/058 (parked) and FAC-312/360 (same building, by design).
+- GitHub since 17:10 MSK (14:10Z): only our own commits. No new issues, PRs or comments.
+- Next leads:
+  - RSC-003 via a zakupki mirror.
+  - PROG-589 via Rosreestr PKK.
+  - PORT-074/123 duplicate check.
+  - Help-wanted issue for the rounded pins (draft is in the final report and needs approval).
