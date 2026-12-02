@@ -1,0 +1,11 @@
+# GIS Quality Loop 2026-12-02 13:12 MSK
+
+- Drift/health 13:13 MSK: none. ATL / 1ab6062e, 3996 e1525d9c, 4326 45657b96, manifest 47e49d25 (= 1234 publish), /data/ports.csv 91418f13; /api/health ok. UM bundle index-DqH8Mttq.js, people.json 901.
+- Win: ARC-FAC-355 Greenland Mines Ltd - Helguvik Industrial Complex: 64.0058/-22.4127 -> 64.0247697/-22.5624029 (~7.59 km W).
+  - Old pin sat ~7.6 km E of Helguvik in open lava terrain (not on the site). No co-site/shared coordinate (checked live 4326). Nearest after move: ARC-PORT-111 558 m, ARC-FAC-395 IdunnH2 806 m.
+  - Source: HMS Stadfangaskra (official Icelandic address register; WFS https://gis.fasteignaskra.is/geoserver/wfs layer public:Stadfangaskra): Stakksbraut 9, 230, SVFNR 2000 Reykjanesbaer, landnr 192423, heitinumer 1104432, TEGHNIT 4 (point with certainty inside lot), YFIRFARID 1 (reviewed), ISN93 325921.7/396186.4, WGS84 64.0247697/-22.5624029. (The weekly Stadfangaskra.csv blob was 0 bytes today; WFS used.)
+  - Lot identity: Greenland Mines Ltd press release 10 Jun 2026 via investornews.com: FROR over c. 60,000 m2 brownfield lot named "Stakksbraut 9" (former United Silicon plant, 33 MW EAF building).
+  - city -> "Stakksbraut 9, 230 Reykjanesbaer (Helguvik industrial area; former United Silicon furnace site)"; sources appended; last_verified 2026-12-02. Eligibility text still spells "Stakkbraut" (not changed).
+- Gate: Zo atlas-proj/_sync_gen_1312.py (from _1234; only PIDS/REV/tmp paths/docstring changed; REV0 308f91f, REV1 7a938a3): PASS. 1317 feats, order same, geom_diffs [ARC-FAC-355], props city/sources/verified traced, port_geom [], lanes 25/25 water-routed, land 3749.0, prog fan 20/20, ship fan 101/101.
+  - Published ~13:16 MSK; 255 copies in 51 dirs. New live: 3996 c7ec6678, 4326 c8e01c2f (wgs84/geojson same), manifest 4a1ecdd7. ports.csv untouched 91418f13. health ok.
+- Next leads: FAC-366 name typo Lailasletta + operator/status refresh (Aker Narvik AS); SHIP-009 Arctech (shares Hietalahti with SHIP-010 - check fan); FAC-329 Horvnes (Helgeland Havn quay source); FAC-376 Andoya (Bleik range vs spaceport); FAC-395 IdunnH2 Helguvik (pin is "OSM vicinity" - check Reykjanesbaer plan/HMS). Parked: FAC-350/PROG-579 (branch gis-1206-fac350-held).
