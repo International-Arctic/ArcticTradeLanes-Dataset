@@ -1,0 +1,30 @@
+# GIS Quality Loop 2026-12-02 09:09 MSK
+
+- Drift/health 09:10 MSK: atlas none. Live 3996 aa96600d, 4326 8bbc855b, manifest c42479c0 (= 1835 baseline). /api/health ok.
+  - ATL home / md5 changed c24e5823 -> 1ab6062e. Not GIS: another agent's HTML/meta work (og image, keywords). Not touched.
+- UM: /api/stats.json geoPinned 1169 / peopleOnMap 903. /api/people.json has 901 entries, 26 with null coords. Bundle index-DqH8Mttq.js unchanged.
+- Shipped (gated, live 09:12 MSK): ARC-PORT-052 Grays Bay Deep-Water Port (proposed), pin 67.7938459/-111.0127848 -> 67.8052253/-110.8709183 (~6.09 km E).
+  - The old pin was the bay centre (OSM relation 13884530 natural=bay). The new pin is the officially sourced project site.
+  - Source: NIRB file 24XN038, Grays Bay Road and Port Project - Project Proposal (Nunami Stantec for West Kitikmeot Resources Corp., Aug 2024), s1.5 Table 1.1. "Grays Bay Port (Wharves)" is at 67 48' 18.811" N, 110 52' 15.306" W.
+    - URL: https://new.reviewboard.ca/sites/default/files/project_document/240812-24xn038-project-proposal-ir1e.pdf
+  - Same table: road northern terminus 67.7967578/-110.8603861; port entirely on Crown land.
+  - FLAG: ARC-CITY-051 "Grays Bay (port site)" city pin 67.8167/-111.0000 was left unchanged.
+  - Dataset 970fd46 (ports.csv + legacy data/ports.csv; lat, lon, sources, last_verified).
+- Gate (Zo atlas-proj/_sync_gen_0909.py, built from the 1835 template; REV0 5a12c0b, REV1 970fd46, PIDS PORT-052): PASS.
+  - Only change to the template: port_geom excludes PIDS, so every other port geometry must still be unchanged.
+  - Both builds came from the canonical atlas-proj with ref/ne_10m_land.geojson. The rebuild-vs-rebuild diff was only ARC-PORT-052 geometry: no prop diffs, no lane changes.
+  - 1317 features, same order, geom_diffs [ARC-PORT-052], 0 prop diffs, port_geom [] (others).
+  - lanes 25/25 water-routed, land 3749.0/3749.0, prog fan 20/20, ship fan 101/101.
+  - Nearest lane (LANE-004) is 47 km away, so no endpoint is tied to this port and no snapping was needed.
+  - 255 copies in 51 dirs. New live: 3996 d1a2128b, 4326 a36d7fb5, manifest 5749c56a.
+- ports.csv copies:
+  - Zo site: the coordinate-only 052 row edit was applied to all 15 non-backup copies; live /data/ports.csv is now 91418f13.
+  - Zo /home/workspace git: NOT committed, because the tracked ports.csv files carry large pre-existing uncommitted diffs from other work.
+  - GitHub Arctic-Trade-Lanes: all 8 copies committed (= live 91418f13).
+- Issue posted: International-Arctic/Arctic-Trade-Lanes#65, the rounded-pins help-wanted issue from the 1201-1811 draft. Its 28/13 list was re-verified against the new live atlas.
+- Next leads:
+  - FAC-313 (planned hub, no site published).
+  - FAC-314 KILA (Brreg gives only "Sydvaranger Industriområde", not geocodable).
+  - PORT-166 (an EMO regime, not a site).
+  - RSC-003, PROG-589, PROG-298/604, FAC-324.
+  - ARC-CITY-051 Grays Bay city pin vs Table 1.1.
