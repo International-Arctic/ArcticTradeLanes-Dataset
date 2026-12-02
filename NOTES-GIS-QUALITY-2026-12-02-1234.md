@@ -1,0 +1,13 @@
+# GIS Quality Loop 2026-12-02 12:34 MSK
+
+- Drift/health 12:35 MSK: none. ATL / 1ab6062e, 3996 033eda60, 4326 a5cf8ec4, manifest e76e156b, /data/ports.csv 91418f13 (= 1135 publish); /api/health ok. UM bundle index-DqH8Mttq.js, stats peopleOnMap 903, people.json 901.
+- Win: ARC-FAC-366 Narvik Green Ammonia (Aker Narvik): 68.5492/17.5571 -> 68.5400143/17.5046237 (~2.37 km WSW, bearing 244 deg).
+  - Old pin: generic Narvik/Kvandal-area centroid (record itself said so). No co-site / shared coordinate (checked live 4326).
+  - Source: Narvik kommune Detaljregulering for Skoglund-Lallasletta, planID 2023003, saksnr 23/1746, tiltakshaver Aker Narvik AS, vedtatt kommunestyret 26.03.2026 sak 045/26 (Lallasletta part uten rettsvirkning until Nordland fylkeskommune formally withdraws innsigelse). Planbeskrivelse NOKV-104-PNA-PLA-00004 v06: hydrogen + ammonia plant, storage tank, desalination placed in field IND at Lallasletta (A=259.1 daa), KAI + HOS in fjord; Skoglund plant option and pipe tunnel dropped.
+  - Pin = IND label point on adopted plankart NOKV-104-PNA-PLA-00005 kartutsnitt 1 av 2 (1:4000, ETRS89/UTM33N), georeferenced from grid ticks -> E 602237 N 7605153. Check: plankart 7/55 label georef vs Kartverket eiendom geokoding 1806-7/55 teig 68.54002/17.50944 agree (<20 m). Kartverket stedsnavn Lallasletta (753377) 68.54364/17.51385.
+  - City text -> "Lallasletta, Bjerkvik (Narvik kommune), Nordland - industrial field IND, ... planID 2023003"; sources appended; last_verified 2026-12-02. Name still says "Lailasletta" (typo) and "Aker Horizons x Statkraft"; operator/status NOT re-verified (plan's tiltakshaver is Aker Narvik AS) -> lead.
+  - Dataset df338ec (arctic_industrial_facilities.csv + data/ copy).
+- Gate: Zo atlas-proj/_sync_gen_1234.py (from _1135; only PIDS/REV/tmp paths/docstring changed; REV0 3acd6b2, REV1 df338ec): PASS. 1317 feats, order same, geom_diffs [ARC-FAC-366], props city/sources/verified traced, port_geom [], lanes 25/25 water-routed, land 3749.0, prog fan 20/20, ship fan 101/101.
+  - Published ~12:38 MSK; 255 copies in 51 dirs. New live: 3996 e1525d9c, 4326 45657b96 (wgs84/geojson same), manifest 47e49d25. ports.csv untouched 91418f13. health ok. Live FAC-366 = [17.504624, 68.540014].
+- Repo sync: ATL 105 atlas copies + 3 facilities mirrors (data/, dataset/, dist/data/); Dataset 15 atlas copies + these notes.
+- Next leads: FAC-366 operator/status refresh (Aker Narvik AS; Statkraft role); FAC-355 Helguvik Stakkbraut 9 (HMS Staðfangaskrá); SHIP-009 Arctech 3-dp (shares Hietalahti with SHIP-010 - check fan first); FAC-329 Horvnes (Helgeland Havn quay source); FAC-376 Andøya (split Bleik range vs spaceport). Parked unchanged: FAC-350/PROG-579 (branch gis-1206-fac350-held).
