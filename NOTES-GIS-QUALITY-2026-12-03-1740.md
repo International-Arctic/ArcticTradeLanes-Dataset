@@ -1,0 +1,15 @@
+# GIS Quality Loop 2026-12-03 17:40 MSK
+- Drift check at 17:40 MSK: none. ATL / 1ab6062e, health ok, 3996 0a2e2b32, 4326 5c09ea69, manifest 0325221d, 1317 features. UM index-DqH8Mttq.js, people.json 901, stats geoPinned 1169 / peopleOnMap 903 (UM not touched).
+- Scan: 47 live Point features have coordinates with 3 or fewer decimals. Non-vessel candidates left: CITY-003/008/055/098/104, PROG-003/279/384/517/581/725/733, FAC-002/311/313/314/386, RSC-001.
+- Shipped: ARC-PROG-733 Videberg Kraft SMR (3x Rolls-Royce SMR). 56.906,12.989 (Falkenberg town; wrong municipality) -> 57.25316,12.10333, the Biskopshagen verksamhetsomrade directly W/SW of Ringhals NPP on Väröhalvön, Varberg. Move ~66.0 km.
+  - Sources: the Vattenfall/Videberg Kraft samradsunderlag of 2026-02-10 (s.6.1 and Figur 9, 1:25000 map; properties Skällåkra 6:3/6:4/6:17/8:18/9:15 and Biskopshagen 1:7/3:2). Also videbergkraft.se/sv/samrad/2026 (supplementary consultation, Nov 2026) and the Länsstyrelsen Halland "Ny kärnkraft" page.
+  - Method: the point is the centroid of the on-land hatched area in Figur 9. I georeferenced the map with the scale bar (191.7 px/km at 400 dpi) and the bbox of OSM Biskopshagens naturreservat way/99625406, then checked it against OSM Videbergs hamn node/306416599 (within ~10 m). Accuracy is about +/-50 m. The point is 0.50 km from Ringhals 4.
+  - Gate _sync_gen_1203_1740.py (REV0 30b8b4f, REV1 e403fc0): PASS. 1317 features, order unchanged, geom_diffs [PROG-733] only, props city/sources/verified, port_geom [], lanes 25/25, land 3749.0/3749.0, prog fan 20/20, ship fan 101/101.
+  - Published 17:46 MSK: 255 copies in 51 dirs. Live 3996 f7eaa3d1, 4326 d4c1253a, manifest 576f11fd; home 1ab6062e unchanged.
+  - Commits: Dataset e403fc0 (data) and b6248a9 (atlas sync, 15 files); ATL 3b78e39 (105 atlas copies).
+- Next candidates:
+  - PROG-279 Esrange (21.086 vs the launch site at about 21.10-21.11E).
+  - FAC-314 KILA (Kirkenes town vs Leirpollen/Bøkfjord site).
+  - FAC-313 Kirkenes preparedness hub.
+  - FAC-002 Norsk e-Fuel Tornio (marked "coords approx").
+  - PROG-581 AIKA Kajaani.
