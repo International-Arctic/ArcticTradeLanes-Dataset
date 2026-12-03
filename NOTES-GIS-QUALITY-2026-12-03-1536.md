@@ -1,0 +1,8 @@
+# GIS Quality Loop 2026-12-03 15:36 MSK
+- Drift 15:36 MSK: none. ATL / 1ab6062e, health ok, 3996 334f6226, 4326 aa3e3f80, manifest e5143f45, 1317 feats. UM index-DqH8Mttq.js, stats geoPinned 1169 / peopleOnMap 903, people.json 901.
+- Shipped: ARC-PROG-458 (USCG Arctic Security Cutter build, Finland leg). Rounded 61.127,21.511 (Rauma town, ~3 km inland) -> 61.1234865,21.4561381, the RMC building at Suojantie 5 (OSM way/1418979404, name=Rauma Marine Constructions), inside Seaside Industry Park shipyard (OSM way/294240416), ~2.97 km. Source for the address: rmcfinland.fi/contact (schema.org PostalAddress Suojantie 5, 26100 Rauma). About 270 m from the ARC-SHIP-011 RMC yard pin, so it does not stack on it. city/sources/last_verified updated.
+  - Gate _sync_gen_1203_1536.py (PIDS PROG-458; REV0 825f97a REV1 d6e2356): PASS 1317, order same, geom_diffs [PROG-458], props city/sources/verified traced to d6e2356, extra [], port_geom [], lanes 25/25, land 3749.0/3749.0, prog fan 20/20, ship fan 101/101; ne_10m_land present.
+  - Published 15:40 MSK: 255 copies / 51 dirs. Live 3996 b35f6624, 4326 b92a43ea, manifest 85cfafa0; home 1ab6062e unchanged.
+  - Commits: Dataset d6e2356 (data) + 663454f (atlas sync, 15 files); ATL 9b6f531 (105 atlas copies).
+- FAC-343 NunaGIS recheck: kort.nunagis.gl is a JS-only map app with no public REST/search endpoint reachable by fetch. Still blocked.
+- Next candidates: PROG-247 Andoya. Andøya Spaceport Pad A is OSM way/1372369263 at 69.1083906,15.5893699; the current pin 69.117,15.682 is ~3.8 km away. It needs an official site source (Andøya Space / Andøy municipality zoning plan). Also FAC-316, FAC-385, PROG-734, RAIL-013.
