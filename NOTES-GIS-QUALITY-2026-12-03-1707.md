@@ -1,0 +1,9 @@
+# GIS Quality Loop 2026-12-03 17:07 MSK
+- Drift 17:08 MSK: none. ATL / 1ab6062e, health ok, 3996 5dc0c5d1, 4326 51f20316, manifest 35adedec, 1317 feats. UM index-DqH8Mttq.js, people.json 901, stats geoPinned 1169 / peopleOnMap 903 (UM not touched).
+- Shipped: ARC-FAC-385 Polar Trans Port rear-base rail terminal. 64.552,40.548 (central Arkhangelsk densify placeholder) -> 64.668323,40.521781 (ul. Pobedy 68s1, Maymaksa okrug), ~13.0 km.
+  - Sources: polartrans.ru/contact-app.html official map point 64.668323,40.521781 'ul. Pobedy 68s1' (also OOO PTP legal address, INN 2901305202). Arkhangelsk city head D. Morev (t.me/eto_morev via arkhangelsk-news.ru 2025-11-11): the rail terminal that opened is on ul. Pobedy in Maymaksa, and the city provided the land plot. news29.ru 2025-11-13: opening on ul. Pobedy, 15 ha. Rail container terminals directory 2026 (Vesti Morskogo Peterburga, company data): terminal address ul. Pobedy 68, siding to Solombalka station ESR 291707, 15 ha, 3,245 m track.
+  - Cross-check: the point is inside OSM landuse=industrial 'Polar trans' way/103695984 (5.1 ha mapped, smaller than the 15 ha site). Zharovikha (64.480953,40.732473) was rejected: no source ties it to the rail terminal, and it is not near Solombalka. Nearest other feature is PROG-141 at 2.76 km (no stacking).
+  - Gate _sync_gen_1203_1707.py (REV0 e21d4e2 REV1 0a956be): PASS 1317, order same, geom_diffs [FAC-385], props city/sources/verified traced, extra [], port_geom [], lanes 25/25, land 3749.0/3749.0, prog fan 20/20, ship fan 101/101; ne_10m_land present.
+  - Published 17:13 MSK: 255 copies / 51 dirs. Live 3996 0a2e2b32, 4326 5c09ea69, manifest 0325221d; home 1ab6062e unchanged.
+  - Commits: Dataset 0a956be (data) + 7b6f9ee (atlas sync, 15 files); ATL 72b744b (105 atlas copies).
+- Next: scan for 3-decimal or rounded non-vessel pins; RAIL-013 is fine; PROG-734 is low priority.
