@@ -1,0 +1,11 @@
+# GIS Quality Loop 2026-12-03 16:39 MSK
+- Drift 16:40 MSK: none. ATL / 1ab6062e, health ok, 3996 a3057b16, 4326 4da6fdee, manifest 19d02fd7, 1317 feats. UM index-DqH8Mttq.js, people.json 901 (UM not touched).
+- Shipped: ARC-FAC-316 Rosatom Western TLU (reoriented to Murmansk Sea Fishing Port). 68.9610,33.0450 (on Port-Vladimir works, OSM way/62688860, outside MMRP cargo district) -> 68.9653431,33.0542118, area centroid of OSM '1 gruzovoy rayon rybnogo porta' (way/86206898, industrial=port, 26.4 ha mapped; northern of MMRP's two cargo districts), ~0.61 km.
+  - Sources: the >51 ha site is MMRP's Northern district (Interfax via atomic-energy.ru 2025-04-17; www1.ru 2026-05-28; EEF-2026 investment catalogue 'Reconstruction of the Northern district of MMRP'). MMRP official pass-office page mmrp.ru/services/uslugi/206/: Northern cargo district border-control office at ul. Tralovaya 38; berths 9-11 in the checkpoint.
+  - Cross-checks: Tralovaya 38 (OSM way/44073725) ~0.30 km; MMRP HQ Tralovaya 12 ~0.23 km. Nearest other feature ARC-SHIP-069 ~0.60 km (no stacking).
+  - Caveat: the OSM polygon (26.4 ha) is smaller than the >51 ha district; the OSM 51.2 ha polygon is the SOUTHERN district (way/86206901), so don't confuse the two.
+  - Gate _sync_gen_1203_1639.py (REV0 b45db99 REV1 a2a87d5): PASS 1317, order same, geom_diffs [FAC-316], props city/sources/verified traced, extra [], port_geom [], lanes 25/25, land 3749.0/3749.0, prog fan 20/20, ship fan 101/101; ne_10m_land present.
+  - Published 16:45 MSK: 255 copies / 51 dirs. Live 3996 5dc0c5d1, 4326 51f20316, manifest 35adedec; home 1ab6062e unchanged.
+  - Commits: Dataset a2a87d5 (data) + e257775 (atlas sync, 15 files); ATL 797c9ee (105 atlas copies).
+- FAC-385 lead (not shipped): current 64.552,40.548 is central Arkhangelsk. polartrans.ru/contact-app.html gives warehouse terminal ul. Pobedy 68 at 64.668323,40.521781 (also the legal address of OOO Polar Trans Port) and Zharovikha terminal 64.480953,40.732473. Neither official page says which one is the new 2025 rear-base rail terminal (3.2 km of track, 150k m2). Confirm that (e.g. dvinanews or gov29 opening release, OSM rail sidings) before moving it.
+- Next: FAC-385 (above), RAIL-013 (corridor pin at the Bodaybo mid-hub, probably fine as-is), PROG-734 low priority; otherwise scan for 3-decimal non-vessel pins.
