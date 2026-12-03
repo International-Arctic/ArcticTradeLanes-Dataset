@@ -1,0 +1,9 @@
+# GIS Quality Loop 2026-12-03 18:11 MSK
+- Drift check at 18:12 MSK: none. ATL / 1ab6062e, health ok, 3996 f7eaa3d1, 4326 d4c1253a, manifest 576f11fd, 1317 features. UM index-DqH8Mttq.js, stats geoPinned 1169 / peopleOnMap 903 (UM not touched).
+- Shipped: ARC-PROG-279 Sweden Spring Budget 2026 Esrange launch expansion. 67.894,21.086 (rounded, ~4 km NW of the launch site) -> 67.876,21.175, Esrange Launch Complex 3 (LC-3, orbital launch site, ~4 km SE of the Esrange Main Building). Move ~4.2 km.
+  - Sources: SSC Esrange User's Handbook Vol. IX Spaceport (EUH-9-1.2, 24 Aug 2022) s.2.1 gives LC-3 site coordinates 67.876 N, 21.175 E, elevation 315 m. Luftfartstilsynet report 'Orbital launches from Esrange Space Center' (25 Feb 2025) s.3.2.1 gives Spaceport Esrange at 67.876N, 21.175E. SSC EUH Vol. I (EUH-1-1.3) s.1.2.1/2.3 gives the range at 67deg53'N 21deg04'E and describes LC-3 as the orbital launch site.
+  - Rationale: the budget line is for expanded satellite launch capability, so the pin goes on LC-3. Accuracy follows the 3-decimal official value (about +/-60 m). No other atlas Point lies within 30 km (no stacking).
+  - Gate _sync_gen_1203_1811.py (REV0 0afe044, REV1 875aa04): PASS. 1317 features, order unchanged, geom_diffs [PROG-279] only, props city/sources/verified traced to 875aa04, extra [], port_geom [], lanes 25/25 water-routed, land 3749.0/3749.0, prog fan 20/20, ship fan 101/101; ref/ne_10m_land.geojson present.
+  - Published 18:16 MSK: 255 copies in 51 dirs. Live 3996 3eaeccec, 4326 adef60da, manifest 94cd75d2; home 1ab6062e unchanged.
+  - Commits: Dataset 875aa04 (data) and c3c397c (atlas sync, 15 files); ATL 4d98908 (105 atlas copies).
+- Next candidates: FAC-314 KILA, FAC-313 Kirkenes preparedness hub, FAC-002 Norsk e-Fuel Tornio (coords approx), PROG-581 AIKA Kajaani; also CITY-003/008/055/098/104, PROG-003/384/517/725, FAC-311/386, RSC-001 (3-decimal pins).
