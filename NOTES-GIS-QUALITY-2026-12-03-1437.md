@@ -1,0 +1,13 @@
+# GIS Quality Loop 2026-12-03 14:37 MSK
+- Drift/health 14:37 MSK: none. ATL / 1ab6062e, /api/health ok, 3996 357122ec, 4326 8febf1eb, manifest 91a88a20 (= 14:22 publish), 1317 feats. UM index-DqH8Mttq.js, stats geoPinned 1169 / peopleOnMap 903, people.json 901.
+- Skelleftea stack (ARC-PROG-114/137/635 on 64.75/20.95, live admin_seat_fan stack_size 3): NOT published, ARC-PROG-635 has no sourced location.
+  - 114: Trabransch Norr, Kanalgatan 77, 3 tr, 931 34 Skelleftea (trabranschnorr.se/kontakt), OSM node 2315799486 64.7513287/20.9642529. OK.
+  - 137 (STIM, Skelleftea hub = Skelleftea Science City): official address Skelleftea Innovation Park, Laboratorgrand 14, hus E, 931 62 (skellefteasciencecity.se/kontakt). No address point for no. 14 in OSM (API map bbox 20.952,64.742,20.962,64.747 has only Laboratorgrand 13 Campusbiblioteket node 11901479779 and 1A); Nominatim gives the street only (way 123655423). Overpass was down. Needs an official address point (Lantmaeteriet or Skelleftea kommun).
+  - 635 VIA: viavasterbotten.se now shows generic 'Via Vasterbotten' tourist-road text. Only directories (exa, directmap, LinkedIn) give Kanalgatan 77 (same building as 114, so it would stack again). No official source for the current office or the agency's status.
+- Found: ARC-PROG-520 (64.7509/20.9526) and ARC-PROG-635 are the same agency (VIA). Cross-referenced, not merged; merging or hiding needs a decision.
+- FAC-343: NunaGIS root lists folders again, but every folder still errors (NOENT01.KNNO.LOCAL:7443 connection refused). Still blocked.
+- Shipped (properties-only, gated): ARC-PROG-520 + ARC-PROG-635 sources note (official URL no longer hosts the agency, status unconfirmed and left unchanged, 520/635 duplicate cross-ref) and last_verified 2026-12-03. Pins unchanged.
+  - Gate _sync_gen_1203_1437.py (from _1203_1412; PIDS {}; REV0 2653176, REV1 01093ab). PASS: 1317 feats, order same, geom_diffs [], props sources/verified x2 traced to 01093ab, extra [], port_geom [], lanes 25/25, land 3749.0/3749.0, prog fan 20/20, ship fan 101/101; ne_10m_land present.
+  - Published 14:42 MSK: 255 copies in 51 dirs. Live 3996 f636151a, 4326 16402f71, manifest 0171fa31; home 1ab6062e unchanged.
+- Commits: Dataset 01093ab (data) + 568a722 (atlas sync, 15 files). ATL 2288f92 (105 atlas copies; PROG CSV mirrors not touched).
+- Next: an official address point for Laboratorgrand 14 (137); an official VIA status/office source (635); a decision on the 520/635 duplicate. Once those exist, move all three in one PIDS and handle the derived position_* props (still a pending decision). FAC-343 when NunaGIS folders recover.
