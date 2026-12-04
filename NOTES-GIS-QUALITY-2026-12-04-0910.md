@@ -1,0 +1,8 @@
+# GIS Quality Loop 2026-12-04 09:10 MSK
+- Drift check at 09:10 MSK: none. ATL / 1ab6062e, health ok, 3996 07488c03, 4326 e4592378, manifest ccced060, 1317 features. UM /api/stats.json geoPinned 1173 (was 1169), peopleOnMap 905 (was 903), bundle index-DqH8Mttq.js unchanged (additive data growth; UM not touched).
+- Shipped: ARC-PROG-384 Arctic Circle Business (ACB), Qeqqata Kommunia business support hub. 66.9390,-53.6720 (rounded town point) -> 66.9390592,-53.6785341, the ACB Sisimiut office at Umiarsualivimmut 2 (OSM node/3806587338 address point, 3911 Sisimiut). Move ~0.28 km W.
+  - Sources: acb.gl/en (official ACB site, 'Where to find us', checked 2026-12-04): Sisimiut, Umiarsualivimmut 2, 1st floor; Maniitsoq, Kuuttartoq 8, 3rd floor. OSM Nominatim resolves 'Umiarsualivimmut 2, Sisimiut' to node/3806587338.
+  - Nearest other atlas points: ARC-PORT-010 Sisimiut Port ~0.19 km, ARC-CITY-011 Sisimiut ~0.23 km (distinct points, no stacking).
+  - Gate _sync_gen_1204_0910.py (REV0 6e940f8, REV1 a6caa03): PASS. 1317 features, order unchanged, geom_diffs [PROG-384] only, props city/sources/verified traced to a6caa03, extra [], port_geom [], lanes 25/25 water-routed, land 3749.0/3749.0, prog fan 20/20, ship fan 101/101; ref/ne_10m_land.geojson present.
+  - Published 09:14 MSK: 255 copies in 51 dirs. Live 3996 b93a250a, 4326 0e6bbfab, manifest 8c22bb0e; home 1ab6062e unchanged.
+- Next candidates: FAC-314 KILA (needs Sor-Varanger plan-map location at Slambanken), CITY-055 Grundartangi, FAC-311 Global Music Vault, RSC-001 Sabetta AKATs (no official site coordinates yet), FAC-386, PROG-725 Kirkwall (low value); FAC-002/313/PROG-581 still have no official site.
