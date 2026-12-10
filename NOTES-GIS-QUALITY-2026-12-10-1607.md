@@ -1,0 +1,5 @@
+# GIS Quality Loop 2026-12-10 16:07 MSK
+
+- Drift: none. Live atlas 3996 40aed8bf / 4326 ed1734d1 / manifest 9240dc8b (Zo out/ and public arctictradelanes.com/atlas.4326.geojson), 1320 features; ATL /api/health ok. UM /api/stats.json geoPinned 1515 / peopleOnMap 1177; bundle index-Bjca_7IV.js.
+- Pin scan: no further Norwegian/Swedish/Finnish mine or mineral rows outside town stacks qualify. ARC-FAC-388 Laver is already on the Bergsstaten concession centroid. ARC-FAC-394 Sakatti: the GTK Mineral Deposit database deposit 949 point 67.54912/26.74967 is about 1.08 km W of the pin, but GTK publishes no coordinate-reliability flag (the Rakka record needs a sign-in), and Tukes KL2024:0002 is a pending mining-permit application, so the pin was not moved. ARC-FAC-304 Sokli: the row is named for the pilot plant, and the GTK deposit 281 point is about 4.09 km NE, so the pin was not moved.
+- Metadata only: added GTK/Tukes register cross-references to ARC-FAC-394 and ARC-FAC-304 sources, with last_verified 2026-12-10 (commit 4df8c58). No atlas publish. Zo mirror synced at 90dc9bbe0 (explicit paths).
