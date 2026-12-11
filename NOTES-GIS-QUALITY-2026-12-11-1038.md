@@ -1,0 +1,13 @@
+# GIS Quality Loop 2026-12-11 10:38 MSK
+
+- Drift before publish: none. Live atlas 3996 0f06c880 / 4326 fefa2504 / manifest 75804c16 (= 10:18:03 MSK publish), 1320 features; /api/health ok. UM stats geoPinned 1515 / peopleOnMap 1177; bundle index-Bjca_7IV.js.
+- Pin win: ARC-PROG-507 NIB — Klaipeda State Seaport Authority EUR 55.5M credit facility. Pin 55.7033/21.1443 -> 55.7194835/21.1203480 (~2.34 km NNW).
+  - Old pin was a Klaipeda city point in the Pelenynas residential area (OSM Nominatim reverse: Taikos pr. 15, DPD parcel locker), not at the port authority.
+  - New pin: OSM building way/183315136 named "Klaipėdos valstybinio jūrų uosto direkcija", addr:housenumber 24, addr:street J. Janonio g., postcode 92251 (Nominatim point 55.7194835/21.1203480; building polygon centroid 55.7195126/21.1207978).
+  - Official address of the borrower AB Klaipėdos valstybinio jūrų uosto direkcija (company code 240329870): https://portofklaipeda.lt/en/port-authority/contacts/ "J. Janonio str. 24-1, LT-92251 Klaipeda"; https://sumin.lrv.lt/lt/struktura-ir-kontaktai/reguliavimo-srities-istaigos-ir-bendroves/ ; https://data.gov.lt/orgs/102/ registered office.
+  - Not co-sited: the only other atlas point within 3 km of the old or new pin is ARC-PROG-507 itself. No lane vertex within 5 km. Non-stacked program pin.
+- Dataset d5424d8: entrepreneur_programs.csv, ARC-PROG-507 latitude/longitude/sources/last_verified only.
+- Gate: canonical Zo atlas-proj (ref/ne_10m_land.geojson present), build_atlas.py run with --dataset/--out into /tmp/gis1211_1038. Base rebuilt from Dataset 9a980df, try from d5424d8. Rebuild-vs-rebuild: only ARC-PROG-507 geometry plus sources/verified. Publish gate _sync_gen_1211_1038.py PASS: 1320 features, order same, geometry diffs [ARC-PROG-507] only, property diffs sources/verified traced to d5424d8, lanes 25/27 water_routed unchanged, land_km 3749.0 unchanged, prog_fan 19/19, ship_water_fan 101/101, port geometry unchanged.
+- Published 10:49:22 MSK. Live https://arctictradelanes.com/data/atlas.3996.geojson md5 e1e73549, 4326/wgs84/atlas.geojson de820607, manifest 54046427. PROG-507 live coordinates [21.120348, 55.719483], verified 2026-12-11. Served copies synced on Zo: 105 copies in 21 dirs.
+- Screened, not moved: FAC-010 RVB Arkhangelsk (sources say only "land plot selected in Arkhangelsk", no site); FAC-009 MIGUNI Anadyr (co-sited ~0.23 km from RSC-006; only "beyond the Bochkotara district", no point).
+- Left parked, not re-raised: Homer ARC-PORT-067 (dedupe decision), FAC-381 Sukhodol (co-sited PROG-702), FAC-391 Provideniya (co-site nudge), UM Sydney speaker swap, Issue #62 reply, FAC-002 draft-plan pin.
